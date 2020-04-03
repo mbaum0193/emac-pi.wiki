@@ -16,9 +16,9 @@ https://www.ifixit.com/Device/eMac
 
 # Taking apart the eMac
 I followed the Motherboard Assembly removal process on ifixit (https://www.ifixit.com/Guide/eMac+Motherboard+Assembly+Replacement/104242) to start. The process was fairly straightforward, the hardest part was keeping track of all the screws. After completing the tutorial, I remove the motherboard from the framing and replaced it back onto the emac.
-![eMac Motherboard Out](https://imgur.com/SENzVRh)
-![eMac CRT Port](https://imgur.com/JbYRUAp)
-![eMac CRT Cable](https://imgur.com/oN3wGv6)
+![eMac Motherboard Out](https://i.imgur.com/SENzVRh.jpg)
+![eMac CRT Port](https://i.imgur.com/JbYRUAp.jpg)
+![eMac CRT Cable](https://i.imgur.com/oN3wGv6.jpg)
 
 
 

@@ -17,14 +17,17 @@ https://www.ifixit.com/Device/eMac
 # Taking apart the eMac
 I followed the Motherboard Assembly removal process on ifixit (https://www.ifixit.com/Guide/eMac+Motherboard+Assembly+Replacement/104242) to start. The process was fairly straightforward, the hardest part was keeping track of all the screws. After completing the tutorial, I remove the motherboard from the framing and replaced it back onto the emac.
 
-### Motherboard Out
+Motherboard Out
 ![eMac Motherboard Out](https://i.imgur.com/SENzVRhh.jpg)
 
-### This is the port that the CRT connects to
+This is the port that the CRT connects to
 ![eMac CRT Port](https://i.imgur.com/JbYRUAp.jpg)
 
-### I removed the connector from the CRT and labeled the cables. I will be soldering the leads onto a female VGA jack
+I removed the connector from the CRT and labeled the cables. I will be soldering the leads onto a female VGA jack
 ![eMac CRT Cable](https://i.imgur.com/oN3wGv6.jpg)
+
+Wiring Diagram for the CRT Cable
+![Wiring Diagram for CRT Cable](https://upload.wikimedia.org/wikipedia/commons/0/0a/EMacVGA.png)
 
 
 

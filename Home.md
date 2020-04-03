@@ -29,6 +29,8 @@ I removed the connector from the CRT and labeled the cables. I will be soldering
 Wiring Diagram for the CRT Cable
 ![Wiring Diagram for CRT Cable](https://upload.wikimedia.org/wikipedia/commons/0/0a/EMacVGA.png)
 
+I'm currently waiting for some parts to come in to continue. In the meantime I'll be looking into how to initialize and control the CRT. Much of this has already been done by here (https://en.wikibooks.org/wiki/How_to_modify_an_eMac_to_use_as_an_external_monitor)
+
 
 
 

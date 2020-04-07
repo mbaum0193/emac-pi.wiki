@@ -94,7 +94,7 @@ overscan_scale=1
 
 3. Reboot the pi and raspberries should appear on the CRT
 
-**More coming soon! Feel free to message me for any help**
+**More coming soon! Feel free to message me for any help/suggestions**
 
 
 
